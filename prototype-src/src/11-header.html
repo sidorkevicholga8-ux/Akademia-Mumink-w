@@ -1,0 +1,68 @@
+<header class="hdr" id="hdr">
+  <div class="wrap hdr__in">
+    <a class="hdr__logo r-small" href="#strona-glowna" aria-label="Akademia Muminków — strona główna"><img src="{{LOGO}}" alt=""></a>
+    <nav class="nav" aria-label="Główna">
+      <div class="nav__item"><a class="nav__link" data-sec="przedszkole" href="#przedszkole">Przedszkole</a></div>
+      <div class="nav__item">
+        <button class="nav__link" data-sec="zlobek" aria-expanded="false" aria-controls="dd-zlobek">Żłobek<svg class="ico"><use href="#i-more"/></svg></button>
+        <div class="dd" id="dd-zlobek" role="menu">
+          <a class="dd__item" role="menuitem" href="#zlobek" data-route="zlobek">Żłobek Akademia Muminków</a>
+          <button class="dd__item" role="menuitem" data-sim>Żłobek Iskierki</button>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" data-sec="cennik" data-pl="cennik" href="#cennik-przedszkole">Cennik</a></div>
+      <div class="nav__item"><a class="nav__link" data-sec="oferta" href="#oferta">Oferta</a></div>
+      <div class="nav__item">
+        <button class="nav__link" data-sec="rodzice" aria-expanded="false" aria-controls="dd-rodzice">Dla rodziców<svg class="ico"><use href="#i-more"/></svg></button>
+        <div class="dd" id="dd-rodzice" role="menu">
+          <a class="dd__item" role="menuitem" data-pl="dokumenty" href="#dokumenty-przedszkole">Dokumenty</a>
+          <a class="dd__item" role="menuitem" data-pl="wyzywienie" href="#wyzywienie-przedszkole">Wyżywienie</a>
+          <a class="dd__item" role="menuitem" data-pl="zajecia" href="#zajecia-przedszkole">Zajęcia</a>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" data-sec="galeria" href="#galeria">Galeria</a></div>
+    </nav>
+    <div class="hdr__right">
+      <div class="lang">
+        <button class="lang__btn" aria-expanded="false" aria-controls="dd-lang" aria-label="Język: polski"><span data-lang-label>PL</span><svg class="ico ico--xs"><use href="#i-more"/></svg></button>
+        <div class="dd" id="dd-lang" role="menu">
+          <button class="dd__item" role="menuitemradio" aria-checked="true" data-lang="PL">PL</button>
+          <button class="dd__item" role="menuitemradio" aria-checked="false" data-lang="EN">EN</button>
+          <button class="dd__item" role="menuitemradio" aria-checked="false" data-lang="ES">ES</button>
+          <button class="dd__item" role="menuitemradio" aria-checked="false" data-lang="Inne">Inne języki</button>
+        </div>
+      </div>
+      <a class="btn btn--primary only-d" href="tel:+48502925125"><svg class="ico ico--xs"><use href="#i-phone"/></svg>502 925 125</a>
+      <a class="ibtn ibtn--primary only-mt" href="tel:+48502925125" aria-label="Zadzwoń 502 925 125"><svg class="ico"><use href="#i-phone"/></svg></a>
+      <button class="ibtn burger only-mt" id="burger" aria-expanded="false" aria-controls="mmenu" aria-label="Otwórz menu"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<div class="scrim scrim--menu" id="menu-scrim"></div>
+<nav class="mmenu" id="mmenu" aria-label="Menu" aria-hidden="true">
+  <a class="mlink" data-sec="przedszkole" href="#przedszkole">Przedszkole</a>
+  <button class="mlink" aria-expanded="false" aria-controls="msub-z">Żłobek<svg class="ico"><use href="#i-more"/></svg></button>
+  <div class="msub" id="msub-z"><ul>
+    <li><a class="mlink" href="#zlobek" data-route="zlobek">Żłobek Akademia Muminków</a></li>
+    <li><button class="mlink" data-sim>Żłobek Iskierki</button></li>
+  </ul></div>
+  <a class="mlink" data-sec="cennik" data-pl="cennik" href="#cennik-przedszkole">Cennik</a>
+  <a class="mlink" data-sec="oferta" href="#oferta">Oferta</a>
+  <button class="mlink" aria-expanded="false" aria-controls="msub-r">Dla rodziców<svg class="ico"><use href="#i-more"/></svg></button>
+  <div class="msub" id="msub-r"><ul>
+    <li><a class="mlink" data-pl="dokumenty" href="#dokumenty-przedszkole">Dokumenty</a></li>
+    <li><a class="mlink" data-pl="wyzywienie" href="#wyzywienie-przedszkole">Wyżywienie</a></li>
+    <li><a class="mlink" data-pl="zajecia" href="#zajecia-przedszkole">Zajęcia</a></li>
+  </ul></div>
+  <a class="mlink" data-sec="galeria" href="#galeria">Galeria</a>
+  <div class="mcta">
+    <a class="btn btn--primary btn--block" href="tel:+48502925125"><svg class="ico ico--xs"><use href="#i-phone"/></svg>Zadzwoń 502 925 125</a>
+    <div class="mlangs" role="radiogroup" aria-label="Język">
+      <button class="dd__item" role="radio" aria-checked="true" data-lang="PL">PL</button>
+      <button class="dd__item" role="radio" aria-checked="false" data-lang="EN">EN</button>
+      <button class="dd__item" role="radio" aria-checked="false" data-lang="ES">ES</button>
+      <button class="dd__item" role="radio" aria-checked="false" data-lang="Inne">Inne języki</button>
+    </div>
+  </div>
+</nav>

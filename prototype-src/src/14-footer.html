@@ -1,0 +1,81 @@
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__top">
+      <a class="r-small" href="#strona-glowna" aria-label="Akademia Muminków — strona główna"><img src="{{LOGO}}" alt=""></a>
+      <div class="ftr__contact">
+        <a class="ftr__phone t-h-l t-bold" href="tel:+48502925125">502 925 125</a>
+        <div class="socials">
+          <a class="social" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener" aria-label="Facebook"><svg class="ico ico--sm"><use href="#i-fb"/></svg></a>
+          <a class="social" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="ico ico--sm"><use href="#i-ig"/></svg></a>
+          <a class="social" href="https://www.tiktok.com/" target="_blank" rel="noopener" aria-label="TikTok"><svg class="ico ico--sm"><use href="#i-tt"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <div class="ftr__cols">
+      <div class="fcol"><p class="t-bold">Placówki</p><ul>
+        <li><a class="flink" href="#przedszkole" data-set-pl="p">Przedszkole Akademia Muminków</a></li>
+        <li><a class="flink" href="#zlobek" data-set-pl="z">Żłobek Akademia Muminków</a></li>
+        <li><a class="flink" href="https://zlobekiskierki.pl" target="_blank" rel="noopener">Żłobek Iskierki</a></li>
+      </ul></div>
+      <div class="fcol"><p class="t-bold">Kontakt</p><ul>
+        <li><a class="flink" href="mailto:kontakt@akademia-muminkow.pl">kontakt@akademia-muminkow.pl</a></li>
+      </ul></div>
+      <div class="fcol"><p class="t-bold">Informacje</p><ul>
+        <li><a class="flink" data-pl="cennik" href="#cennik-przedszkole">Cennik</a></li>
+        <li><a class="flink" href="#oferta">Oferta</a></li>
+        <li><a class="flink" href="#galeria">Galeria</a></li>
+      </ul></div>
+    </div>
+    <div class="ftr__bottom">
+      <div class="ftr__legal t-small">
+        <p>© 2026 Akademia Muminków. Wszelkie prawa zastrzeżone.</p>
+        <p>Dominik Czornak „Akademia Muminków”, NIP 679-301-49-96, REGON 367530127</p>
+        <p class="t-bold">Prototyp do akceptacji — nie jest to oficjalna strona</p>
+      </div>
+      <div class="ftr__links">
+        <a class="flink" href="#dokumenty-przedszkole" data-set-pl="p">Strony prawne</a>
+        <button class="flink" data-open-cookies>Ustawienia cookies</button>
+      </div>
+    </div>
+  </div>
+</footer>
+</div>
+
+<a class="fbtab" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener" aria-label="Facebook Akademii Muminków"><span class="fbtab__txt">Facebook</span><svg class="ico"><use href="#i-fb"/></svg></a>
+
+<div class="cookie-dim" id="cookie-dim" aria-hidden="true"></div>
+<section class="cookie" id="cookie" aria-label="Pliki cookies" aria-hidden="true">
+  <div class="cookie__copy">
+    <h2 class="t-h-l">Pliki cookies na tej stronie</h2>
+    <p class="c-subtle">Używamy niezbędnych cookies. Za Twoją zgodą także statystycznych i marketingowych.</p>
+    <button class="btn btn--link btn--flush" data-sim>Polityka plików cookies</button>
+  </div>
+  <div class="cookie__actions">
+    <button class="btn btn--link" data-open-cookies>Zmień ustawienia</button>
+    <div class="cookie__btns">
+      <button class="btn btn--primary" data-cookie-close>Odrzuć opcjonalne</button>
+      <button class="btn btn--primary" data-cookie-close><span class="ck-long">Akceptuj wszystkie</span><span class="ck-short">Akceptuj</span></button>
+    </div>
+  </div>
+</section>
+
+<div class="scrim scrim--modal" id="modal-scrim"></div>
+<div class="modal" id="cookie-modal" role="dialog" aria-modal="true" aria-labelledby="cm-title">
+  <div class="modal__panel">
+    <h2 class="t-h-l" id="cm-title">Ustawienia cookies</h2>
+    <button class="ibtn ibtn--neutral modal__close" data-modal-close aria-label="Zamknij"><svg class="ico"><use href="#i-close"/></svg></button>
+    <div class="crow"><div class="crow__txt"><p class="t-bold">Niezbędne</p><p class="c-subtle">Zawsze włączone, bez nich strona nie działa.</p></div>
+      <span class="switch switch--locked" role="switch" aria-checked="true" aria-disabled="true" aria-label="Niezbędne: włączone"><svg class="ico ico--xs"><use href="#i-lock"/></svg>Wł.</span></div>
+    <div class="crow"><div class="crow__txt"><p class="t-bold">Statystyczne</p><p class="c-subtle">Pomagają nam zrozumieć, jak korzystasz ze strony.</p></div>
+      <button class="switch" role="switch" aria-checked="false" aria-label="Statystyczne">Wył.</button></div>
+    <div class="crow"><div class="crow__txt"><p class="t-bold">Marketingowe</p><p class="c-subtle">Służą do dopasowania reklam.</p></div>
+      <button class="switch" role="switch" aria-checked="false" aria-label="Marketingowe">Wył.</button></div>
+    <div class="modal__actions">
+      <button class="btn btn--primary" data-modal-close data-cookie-close>Akceptuj wszystkie</button>
+      <button class="btn btn--primary" data-modal-close data-cookie-close>Odrzuć opcjonalne</button>
+      <button class="btn btn--link" data-modal-close data-cookie-close>Zapisz wybór</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>

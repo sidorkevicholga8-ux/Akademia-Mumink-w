@@ -1,0 +1,101 @@
+<div class="page">
+<main id="view" tabindex="-1">
+<section data-page="strona-glowna" class="main">
+  <div class="decor-stars" aria-hidden="true">
+    <img class="dstar" data-px="1" src="{{STAR}}" alt="" style="left:calc(50% + var(--decor-x-r));top:var(--decor-y-1)">
+    <img class="dstar" data-px="2" src="{{STAR}}" alt="" style="left:calc(50% + var(--decor-x-l));top:var(--decor-y-2)">
+    <img class="dstar" data-px="1" src="{{STAR}}" alt="" style="left:calc(50% + var(--decor-x-r));top:var(--decor-y-3)">
+    <img class="dstar" data-px="2" src="{{STAR}}" alt="" style="left:calc(50% + var(--decor-x-l));top:var(--decor-y-4)">
+  </div>
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero__text">
+        <h1 class="t-display-xxl">Niepubliczne przedszkole i żłobek <span class="nowrap"><span class="l-b">A</span><span class="l-o">k</span><span class="l-bs">a</span><span class="l-g">d</span><span class="l-o">e</span><span class="l-bs">mia</span></span> <span class="nowrap"><span class="l-b">M</span><span class="l-o">u</span><span class="l-bs">m</span><span class="l-g">i</span><span class="l-o">n</span><span class="l-bs">k</span><span class="l-g">ó</span><span class="l-bs">w</span></span> w Krakowie</h1>
+        <p class="hero__lead t-body-l c-subtle">Nasze placówki to wyjątkowe miejsca, gdzie maluchy mogą czuć się jak w domu, jednocześnie rozwijając swoje talenty i zainteresowania w atmosferze akceptacji i wsparcia.</p>
+        <div class="hero__btns">
+          <a class="btn btn--primary" href="tel:+48502925125">Zadzwoń 502 925 125</a>
+          <a class="btn btn--secondary" href="#oferta">Zapoznaj się z naszą ofertą</a>
+        </div>
+      </div>
+      <div class="video is-playing" id="video">
+        <div class="video__poster">Wideo 10 s: dron nad obiema placówkami i ogrodem</div>
+        <div class="video__stream" aria-hidden="true">Wideo 10 s: dron nad obiema placówkami i ogrodem</div>
+        <button class="ibtn ibtn--soft video__ctrl" id="video-ctrl" aria-label="Zatrzymaj wideo"><svg class="ico"><use href="#i-pause"/></svg></button>
+      </div>
+    </div>
+
+    <div class="sec">
+      <h2 class="sec__title t-h-xl"><span>Wybierz placówkę</span>
+        <svg class="decor-arrow" id="decor-arrow" viewBox="0 0 74 66" fill="none" aria-hidden="true"><path d="M1.50024 2.82973C31.5002 -3.17027 59.5002 10.8297 53.5002 50.8297M65.5002 40.8297L53.5002 50.8297L43.5002 38.8297" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </h2>
+      <div class="cards">
+        <article class="card card--peach rv">
+          <a class="card__hit" href="#przedszkole" data-set-pl="p" aria-label="Przedszkole Akademia Muminków"></a>
+          <div class="card__img">Zdjęcie budynku</div>
+          <div class="card__body">
+            <div class="card__info">
+              <h3 class="t-h-l">Przedszkole Akademia Muminków</h3>
+              <p class="loc"><svg class="ico ico--sm"><use href="#i-loc"/></svg>Wola Duchacka, ul. Turniejowa 40</p>
+            </div>
+            <a class="btn btn--primary" href="#przedszkole" data-set-pl="p" tabindex="-1">Poznaj nasze przedszkole</a>
+          </div>
+        </article>
+        <article class="card card--green rv">
+          <a class="card__hit" href="#zlobek" data-set-pl="z" aria-label="Żłobek Akademia Muminków"></a>
+          <div class="card__img">Zdjęcie budynku</div>
+          <div class="card__body">
+            <div class="card__info">
+              <h3 class="t-h-l">Żłobek Akademia Muminków</h3>
+              <a class="loc" href="https://www.google.com/maps/search/?api=1&amp;query=ul.%20%C5%81apanowska%205%20Krak%C3%B3w" target="_blank" rel="noopener"><svg class="ico ico--sm"><use href="#i-loc"/></svg>Wola Duchacka, ul. Łapanowska 5</a>
+            </div>
+            <a class="btn btn--primary" href="#zlobek" data-set-pl="z" tabindex="-1">Poznaj nasz żłobek</a>
+          </div>
+        </article>
+        <article class="card card--rose rv">
+          <a class="card__hit" href="https://zlobekiskierki.pl" target="_blank" rel="noopener" aria-label="Żłobek Iskierki (nowa karta)"></a>
+          <div class="card__img">Zdjęcie budynku</div>
+          <div class="card__body">
+            <div class="card__info">
+              <h3 class="t-h-l">Żłobek Iskierki</h3>
+              <p class="loc"><svg class="ico ico--sm"><use href="#i-loc"/></svg>ul. Kanarkowa 1</p>
+            </div>
+            <a class="btn btn--primary" href="https://zlobekiskierki.pl" target="_blank" rel="noopener" tabindex="-1">Poznaj nasz żłobek</a>
+          </div>
+        </article>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="sec__head">
+        <h2 class="sec__title t-h-xl">Nasz Facebook<img class="sec__star" src="{{STAR}}" alt=""></h2>
+        <a class="btn btn--link btn--flush" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener">Obserwuj nas na Facebooku<svg class="ico ico--xs"><use href="#i-open"/></svg></a>
+      </div>
+      <div class="posts">
+        <a class="post post--large rv" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener">
+          <div class="post__img">Zdjęcie</div>
+          <div class="post__body">
+            <p class="t-small c-subtle">Facebook · dd.mm.rrrr</p>
+            <p class="t-h-l t-bold">[Treść posta z Facebooka]</p>
+            <span class="post__more arrow-link arrow-link--ne">Zobacz na Facebooku<svg class="ico ico--xs"><use href="#i-ne"/></svg></span>
+          </div>
+        </a>
+        <div class="posts__col">
+          <a class="post post--compact rv" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener">
+            <div class="post__img">Zdjęcie</div>
+            <div class="post__body">
+              <p class="t-small c-subtle">Facebook · dd.mm.rrrr</p>
+              <p class="t-h-l t-bold">[Treść posta z Facebooka]</p>
+              <span class="post__more arrow-link arrow-link--ne">Zobacz na Facebooku<svg class="ico ico--xs"><use href="#i-ne"/></svg></span>
+            </div>
+          </a>
+          <a class="post post--compact rv" href="https://www.facebook.com/AkademiaMuminkow" target="_blank" rel="noopener">
+            <div class="post__img">Zdjęcie</div>
+            <div class="post__body">
+              <p class="t-small c-subtle">Facebook · dd.mm.rrrr</p>
+              <p class="t-h-l t-bold">[Treść posta z Facebooka]</p>
+              <span class="post__more arrow-link arrow-link--ne">Zobacz na Facebooku<svg class="ico ico--xs"><use href="#i-ne"/></svg></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
