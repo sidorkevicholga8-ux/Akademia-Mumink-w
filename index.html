@@ -944,7 +944,7 @@ a.ev:hover{box-shadow:var(--shadow-raised-hovered);transform:translateY(var(--mo
           </div>
           <div class="kcall">
             <p class="c-subtle">Wszystkie placówki: pn–pt 7:00–17:30</p>
-            <a class="btn btn--primary pulse" href="tel:+48502925125" aria-label="Zadzwoń 502 925 125"><svg class="ico ico--xs" aria-hidden="true"><use href="#i-phone"/></svg><span>502 925 125</span></a>
+            <a class="btn btn--primary" href="tel:+48502925125" aria-label="Zadzwoń 502 925 125"><svg class="ico ico--xs" aria-hidden="true"><use href="#i-phone"/></svg><span>502 925 125</span></a>
           </div>
         </div>
         <div class="map" role="img" aria-label="Mapa: Przedszkole, Żłobek i Żłobek Iskierki">
@@ -1551,8 +1551,8 @@ const seen=new WeakMap();
 function hop(f){if(seen.get(f))return;seen.set(f,1);f.animate([{transform:'translateY(0) rotate(0deg)'},{transform:'translateY(-22px) rotate(-9deg)',offset:.35},{transform:'translateY(0) rotate(4deg)',offset:.68},{transform:'translateY(-6px) rotate(-1deg)',offset:.84},{transform:'translateY(0) rotate(0deg)'}],{duration:900,easing:'ease-in-out',composite:'add'}).finished.then(()=>seen.set(f,0),()=>seen.set(f,0))}
 $$('.badge3d,.fig').forEach(f=>{const zone=f.closest('.card,.icard,.band,h1')||f;zone.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')hop(f)});f.addEventListener('click',()=>hop(f))});
 if(!fine)return;
-/* main buttons lean toward the mouse */
-$$('.btn--primary').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect(),c=v=>Math.max(-6,Math.min(6,v));b.style.translate=c((e.clientX-r.left-r.width/2)*.12)+'px '+c((e.clientY-r.top-r.height/2)*.22)+'px'});b.addEventListener('pointerleave',()=>b.style.translate='')});
+/* all buttons lean toward the mouse */
+$$('.btn,.ibtn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect(),c=v=>Math.max(-6,Math.min(6,v));b.style.translate=c((e.clientX-r.left-r.width/2)*.12)+'px '+c((e.clientY-r.top-r.height/2)*.22)+'px'});b.addEventListener('pointerleave',()=>b.style.translate='')});
 /* round "enlarge" label follows the mouse over photos */
 const cur=document.createElement('div');cur.className='cur';cur.setAttribute('aria-hidden','true');cur.innerHTML='<span>Powiększ</span>';document.body.append(cur);
 let x=0,y=0,cx=0,cy=0,run=0;const loop=()=>{cx+=(x-cx)*.18;cy+=(y-cy)*.18;cur.style.translate=cx+'px '+cy+'px';if(cur.classList.contains('on')||Math.abs(x-cx)>1)requestAnimationFrame(loop);else run=0};
